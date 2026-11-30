@@ -29,7 +29,7 @@ Công thức làm tròn lên: (n_orders + size - 1) // size (với điều kiệ
 ## 4. Bộ nhớ phụ của orders[::-1]
 
 * Biểu thức orders[::-1] tạo ra một danh sách mới trong bộ nhớ chứa toàn bộ bản sao các phần tử theo thứ tự ngược lại.
-* Với khách hàng có 50.000 đơn hàng, orders[::-1] sẽ tạo thêm một list mới gồm **50.000 phần tử** (chiếm bộ nhớ phụ tỉ lệ thuận với tổng số đơn hàng, tức $O(n)$).
+* Với khách hàng có 50.000 đơn hàng, orders[::-1] sẽ tạo thêm một list mới gồm **50.000 phần tử** (chiếm bộ nhớ phụ tỉ lệ thuận với tổng số đơn hàng, tức O(n)).
 
 ## 5. Vị trí đơn mới nhất của trang page; chạy tay trang 2
 
